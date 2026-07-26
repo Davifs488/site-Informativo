@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davifs488 - Desenvolvedor Full Stack</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-code"></i> Davifs488
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#skills">Tecnologias</a></li>
+                <li><a href="#education">Formação</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <!-- Fundo com animação de chuva e nuvens -->
+         
+        <div class="hero-background">
+            <img src="img/pria-sol.jpg" alt="" srcset="">
+            <div class="sky-gradient"></div>
+            <div class="clouds">
+                <div class="cloud cloud1"></div>
+                <div class="cloud cloud2"></div>
+                <div class="cloud cloud3"></div>
+                <div class="cloud cloud4"></div>
+            </div>
+            <canvas id="rainCanvas"></canvas>
+        </div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="animate-title">Olá! Sou Davifs488</h1>
+                    <p class="animate-subtitle">Desenvolvedor Full Stack | Apaixonado por Tecnologia</p>
+                    <p class="hero-description">Transformando ideias em código elegante e funcional</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">Ver Meus Projetos</a>
+                        <a href="#contact" class="btn btn-secondary">Entrar em Contato</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="floating-profile">
+                    
+                    
+                     <img src="img/eu.png" alt="Davifs488" class="profile-img" >
+                        <div class="profile-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills">
+        <!-- Fundo com ondas do mar -->
+        <div class="section-background ocean-bg">
+          
+            <svg class="wave" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,50 Q300,0 600,50 T1200,50 L1200,120 L0,120 Z" fill="url(#waveGradient)"/>
+                <defs>
+                    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:rgba(99,102,241,0.3);stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:rgba(99,102,241,0.1);stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+            </svg>
+            <svg class="wave wave-delay" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,50 Q300,0 600,50 T1200,50 L1200,120 L0,120 Z" fill="url(#waveGradient2)"/>
+                <defs>
+                    <linearGradient id="waveGradient2" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:rgba(139,92,246,0.2);stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:rgba(139,92,246,0.05);stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <div class="container">
+            <h2 class="section-title">Tecnologias & Habilidades</h2>
+            <p class="section-subtitle">Linguagens, frameworks e ferramentas que domino</p>
+            
+            <div class="skills-grid">
+                <!-- JavaScript -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">JavaScript</span>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Linguagem principal para desenvolvimento web</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 95%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories&language=javascript" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- HTML -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">HTML5</span>
+                    </div>
+                    <h3>HTML5</h3>
+                    <p>Estrutura semântica e responsiva</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 95%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- CSS -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">CSS3</span>
+                    </div>
+                    <h3>CSS3</h3>
+                    <p>Estilização avançada e animações</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 92%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- Bootstrap -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">Bootstrap</span>
+                    </div>
+                    <h3>Bootstrap</h3>
+                    <p>Framework CSS para desenvolvimento rápido</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 88%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- Node.js -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">Node.js</span>
+                    </div>
+                    <h3>Node.js</h3>
+                    <p>Runtime JavaScript no backend</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories&language=javascript" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- React -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">React</span>
+                    </div>
+                    <h3>React</h3>
+                    <p>Framework para interfaces dinâmicas</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 88%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories&language=javascript" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- Java -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">Java</span>
+                    </div>
+                    <h3>Java</h3>
+                    <p>Linguagem orientada a objetos - Pós Graduado</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 92%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories&language=java" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- Spring Boot -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">Spring Boot</span>
+                    </div>
+                    <h3>Spring Boot</h3>
+                    <p>Framework Java para APIs e microserviços</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories&language=java" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- MySQL -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">MySQL</span>
+                    </div>
+                    <h3>MySQL</h3>
+                    <p>Banco de dados relacional</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- Python -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">Python</span>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Projetos de estudo e automação</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories&language=python" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- C -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">C</span>
+                    </div>
+                    <h3>C</h3>
+                    <p>Projetos de estudo - Fundamentos</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 78%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories&language=c" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+
+                <!-- C++ -->
+                <div class="skill-card fade-in">
+                    <div class="skill-icon-wrapper">
+                        <span class="skill-text">C++</span>
+                    </div>
+                    <h3>C++</h3>
+                    <p>Projetos de estudo - Programação Avançada</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 77%"></div>
+                    </div>
+                    <a href="https://github.com/Davifs488?tab=repositories&language=cpp" target="_blank" class="skill-link">
+                        <i class="fab fa-github"></i> Ver no GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="education">
+        <!-- Fundo com animação de céu com nuvens -->
+       
+            
+        <div class="section-background sky-bg">
+    
+            <div class="sky-clouds">
+                <div class="moving-cloud mc1"></div>
+                <div class="moving-cloud mc2"></div>
+                <div class="moving-cloud mc3"></div>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2 class="section-title">Formação Acadêmica</h2>
+            <div class="timeline">
+                <!-- Graduação -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3><i class="fas fa-graduation-cap"></i> Bacharelado em Análise e Desenvolvimento de Sistemas</h3>
+                        <p class="timeline-date">2021 - 2024</p>
+                        <p class="timeline-school">Anhanguera - Educacional</p>
+                        <p>Formação completa em desenvolvimento de software, arquitetura de sistemas, banco de dados e engenharia de software.</p>
+                        <div class="badge-group">
+                            <span class="badge">Concluído</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pós em Java -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3><i class="fas fa-certificate"></i> Pós Graduação em Java</h3>
+                        <p class="timeline-date">2024</p>
+                        <p class="timeline-school">Anhanguera - Educacional</p>
+                        <p>Especialização avançada em Java, Spring Boot, arquitetura de microserviços e padrões de design.</p>
+                        <div class="badge-group">
+                            <span class="badge">Concluído</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Licenciatura em Matemática -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3><i class="fas fa-book"></i> Licenciatura em Matemática</h3>
+                        <p class="timeline-date">2024 - Atual (3º Período)</p>
+                        <p class="timeline-school">Anhanguera - Educacional</p>
+                        <p>Cursando atualmente - Desenvolvendo compreensão profunda em matemática, fundamentos de programação e educação.</p>
+                        <div class="badge-group">
+                            <span class="badge">Em Andamento</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects">
+  
+        <!-- Fundo com rio em movimento -->
+        <div class="section-background river-bg">
+          <--! img src="img/gotas, ambiente natural, para site.jpg" alt="">
+            <div class="river-waves">
+                <svg class="river-wave rw1" viewBox="0 0 1200 100" preserveAspectRatio="none">
+                    <path d="M0,30 Q150,0 300,30 T600,30 T900,30 T1200,30 L1200,100 L0,100 Z" fill="rgba(99,102,241,0.2)"/>
+                </svg>
+                <svg class="river-wave rw2" viewBox="0 0 1200 100" preserveAspectRatio="none">
+                    <path d="M0,30 Q150,50 300,30 T600,30 T900,30 T1200,30 L1200,100 L0,100 Z" fill="rgba(139,92,246,0.15)"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2 class="section-title">Meus Projetos</h2>
+            <p class="section-subtitle">Projetos desenvolvidos durante minha jornada de aprendizado</p>
+            <div class="projects-grid">
+                <!-- Projeto 1 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                          <img src="img/E-commerce.jpg" alt="E-commerce">
+                        <--!img src="https://via.placeholder.com/350x250/0f172a/6366f1?text=E-Commerce" alt="E-commerce">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-commerce Moderno</h3>
+                        <p>Plataforma completa de vendas com carrinho, pagamento e painel administrativo.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                           <img src="img/API-REST-Java-Spring .jpg" alt="API REST">
+                        <--!img src="https://via.placeholder.com/350x250/0f172a/6366f1?text=API+REST" alt="API REST">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>API REST com Spring Boot</h3>
+                        <p>API escalável com autenticação JWT, validações e documentação Swagger.</p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                         <--!img src="https://via.placeholder.com/350x250/0f172a/6366f1?text=Dashboard" alt="Dashboard">
+                      
+                        <img src="img/Dashboard.jpg" alt="Dashboard">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Dashboard Administrativo</h3>
+                        <p>Painel de controle com gráficos em tempo real e gerenciamento de dados.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Bootstrap</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 4 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <--!img src="https://via.placeholder.com/350x250/0f172a/6366f1?text=Sistema+Gestao" alt="Sistema de Gestão">
+                        <img src="img/Sistema de gestão escolar.jpg" alt="Sistema de Gestão">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sistema de Gestão Escolar</h3>
+                        <p>Sistema completo para gerenciamento de alunos, notas e turmas.</p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 5 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <--!img src="https://via.placeholder.com/350x250/0f172a/6366f1?text=App+Mobile" alt="App Mobile">
+                        <img src="img/check e lista-aplicativo.jpg" alt="App Mobile">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>App de Tarefas</h3>
+                        <p>Aplicativo mobile para gerenciamento de tarefas com sincronização em nuvem.</p>
+                        <div class="project-tags">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 6 -->
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                         <--!img src="https://via.placeholder.com/350x250/0f172a/6366f1?text=Script+Python" alt="Script Python">
+                  
+                        <img src="img/Scripts de automação.jpg" alt="Script Python">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Scripts de Automação</h3>
+                        <p>Projetos de estudo em Python para automação de tarefas e análise de dados.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Automação</span>
+                            <span>Estudo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <!-- Fundo com nuvens e chuva -->
+        <div class="section-background storm-bg">
+            <div class="storm-clouds">
+                <div class="storm-cloud sc1"></div>
+                <div class="storm-cloud sc2"></div>
+            </div>
+            <canvas id="stormRainCanvas"></canvas>
+        </div>
+
+        <div class="container">
+            <h2 class="section-title">Vamos Conversar?</h2>
+            
+            <div class="contact-content">
+                <!-- Formulário de Contato -->
+                <div class="contact-form-wrapper fade-in">
+                    <h3>Envie uma Mensagem</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Seu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Assunto">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Sua Mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="newsletter-wrapper fade-in">
+                    <h3>Newsletter</h3>
+                    <p>Receba atualizações sobre novos projetos e artigos!</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <div class="form-group">
+                            <input type="text" id="newsName" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="newsEmail" placeholder="Seu Email" required>
+                        </div>
+                        <button type="submit" class="btn btn-secondary">Cadastrar</button>
+                        <div id="newsMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Quick Contact -->
+            <div class="quick-contact fade-in">
+                <h3>Formas Rápidas de Contato</h3>
+                <div class="contact-links">
+                    <a href="https://wa.me/5521983027452?text=Olá%20Davifs488!%20Gostaria%20de%20conversar%20sobre%20seus%20serviços!" 
+                       class="contact-link whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="mailto:sildv45@gmail.com" class="contact-link email">
+                       
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://linkedin.com/in/https://www.linkedin.com/in/davi-ferreira-da-silva-915a891a4/" class="contact-link linkedin" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/Davifs488" class="contact-link github" target="_blank">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Davifs488 - Desenvolvedor Full Stack. Todos os direitos reservados.</p>
+            <p>Obrigado por visitar! 🙏</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
